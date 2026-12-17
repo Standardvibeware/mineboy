@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MINEBOY — Pocket 4-Shade Edition</title>
+  <meta name="description" content="MINEBOY: a 160x144, 4-shade voxel survival game that thinks it is 1992. A Game Boy-styled Minecraft demake running in your browser.">
+  <link rel="stylesheet" href="css/shell.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="console">
+      <div class="cartridge" aria-hidden="true">
+        <div class="cart-ridge"></div>
+        <div class="cart-label">
+          <span class="cart-title">MINEBOY</span>
+          <span class="cart-sub">4-SHADE · 256×256 · 1992</span>
+        </div>
+      </div>
+
+      <div class="gb">
+        <div class="gb-top">
+          <span class="off-on">◀ OFF&nbsp;&nbsp;·&nbsp;&nbsp;ON ▶</span>
+        </div>
+
+        <div class="bezel">
+          <div class="bezel-title"><span>DOT MATRIX WITH STEREO SOUND</span></div>
+          <div class="screen-bezel">
+            <div class="screen">
+              <canvas id="lcd" width="160" height="144" aria-label="MINEBOY game screen"></canvas>
+              <div class="lcd-grid" aria-hidden="true"></div>
+              <div class="lcd-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="power">
+            <span class="led" aria-hidden="true"></span>
+            <span class="power-label">BATTERY</span>
+          </div>
+        </div>
+
+        <div class="brand">MINEBOY<span class="tm">™</span></div>
+
+        <div class="controls">
+          <div class="dpad" aria-label="D-pad">
+            <button type="button" class="dp up" data-btn="up" aria-label="Up"></button>
+            <button type="button" class="dp left" data-btn="left" aria-label="Left"></button>
+            <div class="dp-center" aria-hidden="true"></div>
+            <button type="button" class="dp right" data-btn="right" aria-label="Right"></button>
+            <button type="button" class="dp down" data-btn="down" aria-label="Down"></button>
+          </div>
+
+          <div class="ab" aria-label="A and B buttons">
+            <button type="button" class="round b" data-btn="b" aria-label="B">B</button>
+            <button type="button" class="round a" data-btn="a" aria-label="A">A</button>
+          </div>
+
+          <div class="center-btns">
+            <div class="pill-wrap">
+              <button type="button" class="pill" data-btn="select" aria-label="Select"></button>
+              <span>SELECT</span>
+            </div>
+            <div class="pill-wrap">
+              <button type="button" class="pill" data-btn="start" aria-label="Start"></button>
+              <span>START</span>
+            </div>
+          </div>
+
+          <div class="speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="legend">
+      <b>Keyboard &amp; mouse:</b> <kbd>WASD</kbd> move · <b>click the LCD</b> to capture the mouse · <kbd>LMB</kbd> mine ·
+      <kbd>RMB</kbd> place / use · <kbd>Space</kbd> jump · <kbd>1–9</kbd> hotbar · <kbd>E</kbd> items · <kbd>C</kbd> craft ·
+      <kbd>Esc</kbd> menu · <kbd>M</kbd> sound. The shell's own buttons and D-pad work too.
+    </p>
+  </main>
+
+  <script src="js/gfx.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/mobs.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

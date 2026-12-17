@@ -1,0 +1,13 @@
+# runtime / build scratch
+rom/*.ram
+rom/*.sav
+rom/*.o
+rom/*.ihx
+rom/*.lst
+rom/*.sym
+rom/*.cdb
+rom/*.adb
+rom/*.asm
+rom/*.rst
+rom/*.noi
+node_modules/
